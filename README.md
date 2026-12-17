@@ -24,3 +24,6 @@ Estimated Shipping (UPS Express Saver): $24.82
 Note: JLCPCB hides the PCB assembly option on my account due to my region (Kazakhstan) 
 so i couldn't get past the BOM/CPL upload  step on their site. The assembly soct abovve is estimated based on
 the guide's standart  BOM, and all GERBER, BOM amd the POS files are ready  in the "production" folders
+! [3D View] (3d.png)
+! [PCB Layout] (pcb.png)
+! [Schematic] (schematic.png)
